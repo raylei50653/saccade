@@ -1,5 +1,13 @@
 # Saccade
 
+> **封存通知（2026-11-28）**
+>
+> 本儲存庫保留舊版 Saccade 的原始碼、實驗結果與開發紀錄，停止主線維護。
+> 後續 C++／CUDA 追蹤系統開發請見 [saccade_v1](https://github.com/raylei50653/saccade_v1)。
+>
+> `saccade_v1` 是重新實作；功能範圍、介面、部署條件與驗收結果以新庫文件為準。
+> 以下 README 與本庫 Issues 保留原版本的歷史狀態，供查閱與追溯。
+
 高效率邊緣視覺感知與 MOT 評估系統：YOLO26s TensorRT detection + Mamba-FPN
 detection head + C++/CUDA `GPUByteTracker`（GMC、auction association、bidirectional
 bridge relink），ReID-free 即時多目標追蹤。
